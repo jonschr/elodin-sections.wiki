@@ -1,2 +1,2 @@
-## Style-Ready Classes
-- *checkerboard-wide*: a wider layout for checkerboard sections which will accommodate more text. This will not change font sizes, but that may be useful to add into your theme's stylesheet, as that's a similar need.
+### Style-Ready Classes
+- **checkerboard-wide**: a wider layout for checkerboard sections which will accommodate more text. This will not change font sizes, but that may be useful to add into your theme's stylesheet, as that's a similar need.
